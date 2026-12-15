@@ -15,7 +15,7 @@ set -euo pipefail
 
 QUAKE3E_REPO="${QUAKE3E_REPO:-https://github.com/ec-/Quake3e.git}"
 QUAKE3E_REFERENCE="${QUAKE3E_REFERENCE:-/home/poul/programmering/git/Quake3e}"
-QUAKE3E_COMMIT="${QUAKE3E_COMMIT:-3173cef096dd0cb2fea26d91bce71049061f5a13}"
+QUAKE3E_COMMIT="${QUAKE3E_COMMIT:-1d1d3b763199e418b42005f4797509e9ec026645}"
 
 HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 SRC="$HERE/build/Quake3e"

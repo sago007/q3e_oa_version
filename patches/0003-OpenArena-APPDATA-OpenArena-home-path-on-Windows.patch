@@ -13,7 +13,7 @@ Co-Authored-By: Claude Fable 5.1 <noreply@anthropic.com>
  1 file changed, 1 insertion(+), 5 deletions(-)
 
 diff --git a/code/win32/win_shared.c b/code/win32/win_shared.c
-index 5729a37d..a0738e2d 100644
+index 39d5747d..695336f9 100644
 --- a/code/win32/win_shared.c
 +++ b/code/win32/win_shared.c
 @@ -101,7 +101,6 @@ Sys_DefaultHomePath
@@ -44,5 +44,5 @@ index 5729a37d..a0738e2d 100644
  
  
 -- 
-2.53.0
+2.55.0
 
